@@ -1,0 +1,6 @@
+{
+  "name": "明眸控糖",
+  "description": "专为糖尿病视网膜病变（糖网病）患者设计的本地优先大字版健康管理与自测应用",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
